@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "gearhead-1",
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "cedarcreekmtn-1",
+			"database_id": "33fa282c-fc4f-4634-be6c-d434002453fb"
+		}
+	]
+}
